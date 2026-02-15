@@ -1,0 +1,84 @@
+body {
+    font-family: sans-serif;
+    background: white;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    background: white;
+    width: 650px;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.tag {
+    background: red;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.info {
+    margin: 15px 0 25px;
+    color: black;
+    font-size: 15px;
+}
+
+.info span {
+    margin-right: 18px;
+}
+
+h2 {
+    margin-top: 30px;
+    font-size: 24px;
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+}
+
+
+.check-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.check-list li {
+    margin: 8px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.check-list li::before {
+    content: "✔";
+    color: orangered;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.steps li {
+    margin: 10px 0;
+    margin-left: -10px;
+}
+
+.tip {
+    background: white;
+    padding: 12px;
+    border-left: 5px solid rgb(168, 168, 234);
+    margin-top: 20px;
+    font-size: 15px;
+}
+
